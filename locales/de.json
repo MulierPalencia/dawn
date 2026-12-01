@@ -927,12 +927,27 @@
           },
           "ship_separately": {
             "many": "sie separat versenden"
+          },
+          "select_location_or_remove_items": {
+            "many": "Wählen Sie einen anderen Abholort aus oder entfernen Sie sie."
+          },
+          "ship_items_separately": {
+            "many": "Artikel separat versenden"
+          },
+          "select_location_or_ship_separately": {
+            "many": "Wähle einen anderen Abholort oder versende sie separat."
           }
         },
         "bundle_removal_modal": {
           "message": {
             "many": "{{items}} sind Teil von {{bundle}}. Die Artikel im Paket werden ebenfalls entfernt."
           }
+        },
+        "available_item_count": {
+          "many": "%{available} von %{count} verfügbaren Artikeln"
+        },
+        "available_of_item_count": {
+          "many": "%{available} von %{count} Artikeln"
         }
       },
       "customer_account": {
