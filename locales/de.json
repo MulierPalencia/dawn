@@ -1001,7 +1001,10 @@
         "suburb_label": "Viertel"
       },
       "wallets": {
-        "place_order": "Bestellung aufgeben"
+        "place_order": "Bestellung aufgeben",
+        "first_shipment_shipping_option": {
+          "many": "Erste Lieferungen: {{options}}"
+        }
       },
       "split_delivery": {
         "delivery_method": "Geteilte Lieferform",
