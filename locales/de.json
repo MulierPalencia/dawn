@@ -778,11 +778,39 @@
         "recurring_totals_with_policies": {
           "first_cycles": {
             "many": "Erste %{count} Zahlungen jeweils %{total_price}"
+          },
+          "following_cycles_by_interval": {
+            "week": {
+              "many": ", dann %{total_price} alle %{count} Wochen"
+            },
+            "year": {
+              "many": ", dann %{total_price} alle %{count} Jahre"
+            },
+            "month": {
+              "many": ", danach %{total_price} alle %{count} Monate"
+            },
+            "day": {
+              "many": ", danach %{total_price} alle %{count} Tage"
+            }
           }
         },
         "recurring_totals_with_initial_order_shipping_discount_with_policies": {
           "first_cycles": {
             "many": ", dann %{count} Zahlungen von jeweils %{total_price}"
+          }
+        },
+        "recurring_totals_by_interval": {
+          "day": {
+            "many": "%{total_price} alle %{count} Tage"
+          },
+          "week": {
+            "many": "%{total_price} alle %{count} Wochen"
+          },
+          "year": {
+            "many": "%{total_price} alle %{count} Jahre"
+          },
+          "month": {
+            "many": "%{total_price} alle %{count} Monate"
           }
         }
       },
